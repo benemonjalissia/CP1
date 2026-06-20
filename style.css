@@ -1,0 +1,67 @@
+/* Basic page layout */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+  margin: 0;
+}
+
+/* Form container */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Inputs + textarea */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Submit button */
+button {
+  margin-top: 20px;
+  padding: 10px;
+  width: 100%;
+  background-color: #00ccb1;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Feedback entries */
+#feedback-display {
+  margin-top: 30px;
+  padding: 10px;
+}
+
+.feedback-entry {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-left: 4px solid #00ccb1;
+  border-radius: 4px;
+}
+
+
